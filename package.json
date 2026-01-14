@@ -1,0 +1,33 @@
+{
+  "name": "blitz-current-date",
+  "version": "1.0.0",
+  "description": "Fetch the current date and time for any timezone using the Blitz API",
+  "type": "module",
+  "main": "blitz-current-date.js",
+  "scripts": {
+    "start": "node blitz-current-date.js",
+    "dev": "node blitz-current-date.js --region 'America/New_York'",
+    "test": "node --check blitz-current-date.js"
+  },
+  "keywords": [
+    "blitz-api",
+    "date",
+    "time",
+    "timezone",
+    "current-date",
+    "utilities"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/blitz-current-date.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/blitz-current-date/issues"
+  },
+  "homepage": "https://github.com/yourusername/blitz-current-date#readme"
+}
